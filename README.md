@@ -25,4 +25,3 @@ A Computer Science student dedicated to building clean, optimized, and scalable 
 #### 🌐 Connect
 * **Professional:** [LinkedIn](https://www.linkedin.com/in/malaika-abid-0057193b1)
 * **Services:** [Fiverr](https://www.fiverr.com/dev_malaika)
-* 
